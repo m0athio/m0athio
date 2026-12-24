@@ -17,6 +17,8 @@ Computer Engineering student at **Palestine Polytechnic University**, based in *
 
 ### Featured Project
 
+![Palestinian Heritage Atlas](https://github.com/momenarman-max/Multi-Database-Heritage-Atlas-/raw/main/project/docs/images/atlas-cover.png)
+
 [Multi-Database Heritage Atlas](https://github.com/momenarman-max/Multi-Database-Heritage-Atlas-)
 
 A Palestinian heritage guide whose local demo integrates PostgreSQL, MongoDB, Neo4j and Redis.

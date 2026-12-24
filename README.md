@@ -9,6 +9,10 @@ Computer Engineering student at **Palestine Polytechnic University**, based in *
 - Smart Home Automation
 - CCTV Systems
 
+### Languages
+
+Python • JavaScript • C++
+
 ### Contact
 
 [mezonassar25@gmail.com](mailto:mezonassar25@gmail.com)

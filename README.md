@@ -1,3 +1,5 @@
+![Banner](./Blue%20and%20Dark%20Modern%20Tech%20LinkedIn%20Banner.png)
+
 ## Hi there 👋
 
 <!--
